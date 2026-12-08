@@ -3,6 +3,10 @@
 ## this script is only run if actual change to domain/path is detected
 ## new values in $domain / $path, old values in $old_domain / $old_path
 
+#=================================================
+# IMPORT GENERIC HELPERS
+#=================================================
+
 source _common.sh
 source /usr/share/yunohost/helpers
 
